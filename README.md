@@ -1,43 +1,49 @@
-# Hey, I'm Chandu M
+<!-- Animated profile header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=CHANDU%20M&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Data%20Scientist%20%7C%20Python%20%7C%20Data%20Analytics&descAlignY=58&descSize=17" width="100%" alt="Animated profile header"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+data+into+insights;Python+%7C+NumPy+%7C+Pandas+%7C+Matplotlib;Learning+Data+Science+by+building+projects" alt="Animated typing introduction"/>
+</div>
 
-### Aspiring Data Scientist · Python · Data Analysis · AI & DS Student
-
-<p>
-  <a href="https://github.com/chandum9astdominic-cmyk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:chandum9a.stdominic@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<div align="center">
+  <a href="https://github.com/chandum9astdominic-cmyk"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="mailto:chandum9a.stdominic@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=chandum9astdominic-cmyk&style=for-the-badge&color=blue" alt="Profile views"/>
+</div>
 
 > Turning raw data into useful insights through Python, analysis, visualization, and continuous learning.
 
 ---
 
-## 01 · WHO AM I?
+## About Me
 
 I'm **Chandu M**, an Artificial Intelligence & Data Science student based in Bengaluru, India. I'm building my skills in data science by learning the fundamentals, analysing datasets, writing Python code, and working on practical projects.
 
 I enjoy understanding data, finding patterns, asking meaningful questions, and communicating results through visualizations. My current focus is strengthening my foundations in Python, NumPy, Pandas, Matplotlib, statistics, and SQL while exploring the wider data science and machine learning workflow.
 
-```text
-$ whoami
-name       : Chandu M
-field      : Artificial Intelligence & Data Science
-focus      : Data Science and Data Analysis
-languages  : Python, Java (foundational)
-data tools : NumPy, Pandas, Matplotlib
-learning   : SQL, statistics, machine learning
-goal       : Grow into a skilled Data Scientist
-```
+- Currently focused on **Data Science and Data Analysis**
+- Practising Python, NumPy, Pandas, Matplotlib, and statistics
+- Exploring SQL and machine learning
+- Interested in real-world datasets, analytical problem-solving, and open source
 
 ---
 
-## 02 · MY DATA SCIENCE TOOLKIT
+## My Data Science Toolkit
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,vscode,docker" alt="Programming and developer tools"/>
+  <br/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=blue" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</div>
 
 | Area | Technologies / Concepts |
 |:---|:---|
 | Programming | Python, Java (foundational) |
 | Data manipulation | NumPy, Pandas |
 | Data visualization | Matplotlib |
-| Data analysis | Exploratory Data Analysis (EDA), descriptive statistics, data cleaning |
+| Data analysis | EDA, descriptive statistics, data cleaning |
 | Statistics | Mean, median, mode, variance, standard deviation, percentiles |
 | Databases | SQL (learning) |
 | Development tools | Jupyter Notebook, Git, GitHub, VS Code |
@@ -47,7 +53,7 @@ goal       : Grow into a skilled Data Scientist
 
 ---
 
-## 03 · PROJECTS & PRACTICE
+## Projects & Practice
 
 ### Python · NumPy · Pandas
 
@@ -65,16 +71,14 @@ An AI-powered patient case-taking and pre-consultation platform. This project gi
 
 [View repository](https://github.com/chandum9astdominic-cmyk/medikiosk)
 
-### Data and Python practice
-
-I also maintain smaller coding and practice repositories as I strengthen my programming fundamentals and problem-solving skills.
+### More coding practice
 
 - [NumPy practice](https://github.com/chandum9astdominic-cmyk/numpy-practice)
 - [DSA with Java](https://github.com/chandum9astdominic-cmyk/DSA-JAVA)
 
 ---
 
-## 04 · DATA ANALYSIS EXPERIENCE
+## Data Analysis Experience
 
 I have practised analysing datasets and applying core statistical and visualization techniques, including:
 
@@ -83,11 +87,15 @@ I have practised analysing datasets and applying core statistical and visualizat
 - **Data visualization:** creating plots and histograms with Matplotlib to explore distributions and patterns.
 - **Dataset exercises:** student performance, employee salary, Titanic passenger data, and historical stock-price analysis.
 
+<div align="center">
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="280" alt="Animated data visualization illustration"/>
+</div>
+
 I am continuing to improve my ability to turn these exercises into complete, well-documented analysis projects.
 
 ---
 
-## 05 · CURRENT LEARNING ROADMAP
+## Current Learning Roadmap
 
 ```text
 Python fundamentals       → Practising
@@ -103,16 +111,20 @@ My approach is project-based: learn a concept, apply it to a dataset, document w
 
 ---
 
-## 06 · GITHUB ACTIVITY
+## GitHub Statistics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chandum9astdominic-cmyk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandum9astdominic-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=chandum9astdominic-cmyk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandum9astdominic-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <br/>
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=chandum9astdominic-cmyk&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <br/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=chandum9astdominic-cmyk&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
 </div>
 
 ---
 
-## 07 · GOALS
+## Goals
 
 - Build a strong foundation in statistics, Python, and data analysis.
 - Become proficient in NumPy, Pandas, Matplotlib, and SQL.
@@ -123,21 +135,16 @@ My approach is project-based: learn a concept, apply it to a dataset, document w
 
 ---
 
-## 08 · LET'S CONNECT
+## Let's Connect
 
-<p>
+<div align="center">
   <a href="https://github.com/chandum9astdominic-cmyk"><img src="https://img.shields.io/badge/GitHub-chandum9astdominic--cmyk-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
   <a href="mailto:chandum9a.stdominic@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+</div>
 
 I'm interested in learning, collaborating, contributing to open source, and building projects that use data to solve practical problems.
 
----
-
-<p align="center">
-
-**Learn · Analyse · Build · Iterate**
-
-*Thanks for visiting my profile!*
-
-</p>
+<div align="center">
+  <h3>Learn · Analyse · Build · Iterate</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Decorative animated footer"/>
+</div>
